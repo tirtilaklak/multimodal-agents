@@ -1,0 +1,33 @@
+Software in this repository is released under the MIT License.
+
+Copyright (c) 2026 Musa Emin Ozdem
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the software and associated documentation files covered by the MIT-licensed
+portion of this repository (the "Software"), to deal in the Software without
+restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Software, and
+to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The original documentation, report, figures and compilation of derived
+statistics are available under CC BY 4.0 to the extent of the author's rights.
+This grant does not cover third-party material. Consult the upstream sources
+for their terms. No license to the DuplexWorld-Omni recordings is granted here.
+
+https://creativecommons.org/licenses/by/4.0/
+
+The comparison patch includes material from DuplexWorld. Its source is
+copyright (c) 2026 Aryan Bhosale. Its MIT notice is in review/LICENSE.upstream.
+The changes and regression tests are offered under the MIT License.

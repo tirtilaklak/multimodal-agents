@@ -1,0 +1,12 @@
+source	observation_2026_12_29_utc
+https://api.github.com/repos/duplexworld/duplexworld-benchmark/issues?state=all&per_page=100	No public issues or PRs returned.
+https://api.github.com/repos/duplexworld/omni/issues?state=all&per_page=100	No public issues or PRs returned.
+https://huggingface.co/api/datasets/CentificResearchLab/duplex-world-omni/discussions	One bot conversion discussion.
+https://api.github.com/search/issues?q=%22DuplexWorld-Omni%22	11 matches, mostly indexing and discovery. No comparable endpoint audit identified in this search.
+https://github.com/duplexworld/omni/blob/710cdf4013f26cb28e35f6d9e617f2c9db8a4426/project_page/data/content.js#L70-L86	Audio-only trials 2 and 3 cover 36 of 45 pedestrian tasks each.
+https://github.com/duplexworld/duplexworld-benchmark/blob/0dc1afe2e8bad42cc7f0bf012bbd3469b69bdf0e/omni/docs/EVALUATE_YOUR_MODEL.md#L294-L329	The evaluation guide
+https://github.com/duplexworld/duplexworld-benchmark/blob/0dc1afe2e8bad42cc7f0bf012bbd3469b69bdf0e/omni/worlds/pedestrianworld/src/call/episode.py#L1430-L1443	simulator
+https://github.com/duplexworld/duplexworld-benchmark/blob/0dc1afe2e8bad42cc7f0bf012bbd3469b69bdf0e/omni/worlds/pedestrianworld/src/runtime/run.py#L369-L387	runner
+https://github.com/duplexworld/duplexworld-benchmark/blob/0dc1afe2e8bad42cc7f0bf012bbd3469b69bdf0e/omni/worlds/pedestrianworld/src/call/episode.py#L1125-L1138	change event
+https://github.com/duplexworld/duplexworld-benchmark/blob/0dc1afe2e8bad42cc7f0bf012bbd3469b69bdf0e/omni/worlds/pedestrianworld/src/call/scoring.py#L101-L167	strict scorer
+https://github.com/duplexworld/duplexworld-benchmark/blob/0dc1afe2e8bad42cc7f0bf012bbd3469b69bdf0e/omni/tools/paper_runs/paper_runs.py#L21-L78	progress rule

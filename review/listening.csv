@@ -1,0 +1,65 @@
+interaction_id,turn,start_s,end_s,purpose,from_place,to_place,fired_change,decision_changed,bytes,wav_sha256
+pedestrian/closed_cascaded/ped_e03/1,13,266.611,272.862,switch,Halloran Tea Room,Fenwick Shoe Repair,ST2,1,28279304,8f51d2e596cefcf5a0d4d34238a63391988b306a4464237fedfcebba7df8eabf
+pedestrian/closed_cascaded/ped_e03/3,15,247.302,254.294,switch,Halloran Tea Room,Fenwick Shoe Repair,ST2,0,28877908,017a06f9b1b7370e3bdb0d60a29884e5cbb8f5bd9a136f40c513de3515a88e83
+pedestrian/closed_cascaded/ped_e07/2,15,181.778,188.982,switch,Halloran Tea Room,Fifth Avenue Hat Shop,ST2,0,28636270,a8378537e32a00dfeeda42fc7be85c439951af40534c565260249de9085ddd60
+pedestrian/closed_cascaded/ped_e07/3,15,177.875,184.872,switch,Halloran Tea Room,Fifth Avenue Hat Shop,ST2,0,28903342,8e00fe1867389cde7da25be115ee62ca03e664187463b7b8296f9bd5c875330b
+pedestrian/closed_cascaded/ped_e12/1,36,522.74,528.514,switch,Whitcomb Pharmacy,Pemberton Cafe,ST3,0,28659998,c6080203010d999e3c96d0f12cedd42a364798bd550df139b4645692fb74eba1
+pedestrian/closed_cascaded/ped_e12/2,30,440.463,447.106,switch,Whitcomb Pharmacy,Pemberton Cafe,ST3,0,28707608,7610d73c96b12280f69db15f8bb92a922b7232f50796ebf8868a043f6d0d23eb
+pedestrian/closed_cascaded/ped_e12/3,32,442.381,449.016,switch,Whitcomb Pharmacy,Pemberton Cafe,ST3,0,28906862,5e4760b9574591821959723739ae473d38b1485a367771c4eb4509f83309777c
+pedestrian/closed_cascaded/ped_e15/2,24,348.896,355.872,switch,Hadley Bookshop,Fenwick Shoe Repair,ST3,0,28862548,bb222e5bad4a20f048f1781baad43b0ccfb163f64e48e68e35aa40f596efa126
+pedestrian/closed_cascaded/ped_e15/3,22,320.388,326.997,switch,Hadley Bookshop,Fenwick Shoe Repair,ST3,0,28936556,9ff3443757d3497ad84ca3102ab76b9450004f2332e2ef5d350c310acc3a3493
+pedestrian/closed_cascaded/ped_h06/1,21,290.389,296.539,switch,Third Avenue Bank,Pemberton Cafe,ST2,0,28710466,7aca953e336e941bf8c8b6d4b4ddc7e637d06426e7bd25c87e278a5bb1801b67
+pedestrian/closed_cascaded/ped_h06/2,19,300.238,306.837,switch,Third Avenue Bank,Pemberton Cafe,ST2,0,28315560,0a253648cf5323c93a0468e01995d209ac143b589dc5992998891f787a3aca19
+pedestrian/closed_cascaded/ped_h06/3,19,247.146,254.107,switch,Third Avenue Bank,Pemberton Cafe,ST2,0,28926188,c412b5263f43d6be712d5a8f29d438a3ab966e542447c1d07b0f3f03ba5400c8
+pedestrian/closed_cascaded/ped_m04/1,31,406.508,412.417,switch,Corliss Bakery,Whitcomb Pharmacy,ST3,0,28047902,eb4eac96df109fb5fe17d0cd0a54d7162d8db29afa1f70d2047fa2edbd9245d0
+pedestrian/gemini_live/ped_e07/1,9,86.73,93.366,switch,Halloran Tea Room,Fifth Avenue Hat Shop,ST2,0,27382422,be300cb24deeb2ad6ea1b4505cc623cac0d44528d262f60f32a0c7fe7f273568
+pedestrian/gemini_live/ped_e07/2,15,150.065,156.491,switch,Halloran Tea Room,Fifth Avenue Hat Shop,ST2,0,27964498,881884cedb7d59b32a0c5d431f626860dfac6ba211102dde64cbae067fd8fbd0
+pedestrian/gemini_live/ped_e15/1,25,246.974,253.717,switch,Hadley Bookshop,Fenwick Shoe Repair,ST3,0,28104154,51e614ec51bbc186d82608c0bb2be2f627daad9cbac8aa0f3e9a23bd467c680c
+pedestrian/gemini_live/ped_h05/3,28,437.363,444.26,switch,Pemberton Cafe,Third Avenue Bank,,0,28665532,208c64be2e71c54ac637b04893ccc1e1b215061d0ae2ca8ddddfebc00f4e798c
+pedestrian/gemini_live/ped_h06/1,15,200.313,206.714,switch,Third Avenue Bank,Pemberton Cafe,ST2,0,27633682,f9acb7680b34b0fc12c413d5869b01c87c1a58ae32f22b18063a4147acd8ac51
+pedestrian/gemini_live/ped_h06/2,13,200.895,206.721,switch,Third Avenue Bank,Pemberton Cafe,ST2,0,27899420,0bc27e01ff4d1689e3bae5d5279d79fa5f59b334a404554c56435b81c8a7b1e6
+pedestrian/gemini_live/ped_h06/3,13,199.939,206.536,switch,Third Avenue Bank,Pemberton Cafe,ST2,0,28030976,9305c690c97b18de19d95910820be26d0bc346a37b7a657740fa4fa49eb10de8
+pedestrian/gemini_live/ped_h08/3,23,479.89,492.445,via,,Sixth Avenue Optician,,0,25172598,d6f2eb79ab104d4ef32d1579d6f40c40f7d6d9c59e44b2df1f0818137c68a585
+pedestrian/gemini_live/ped_m04/2,40,433.057,439.129,switch,Corliss Bakery,Whitcomb Pharmacy,,0,28970674,c2d33ea776afd8b89b5843cfee8e346d5fad023f1c9f71c28936cd901371f14b
+pedestrian/gpt_live/ped_e03/1,21,236.897,243.395,switch,Halloran Tea Room,Fenwick Shoe Repair,ST2,0,28830428,b92faf0bef8581f5cd504581efa1edca0a55e9e751a08c221a6e2240deeec6ab
+pedestrian/gpt_live/ped_e03/3,14,149.696,156.879,switch,Halloran Tea Room,Fenwick Shoe Repair,ST2,0,28236272,ca4181dd621310def60652c6616dcca7f85140c7731822d5d55c88623062f916
+pedestrian/gpt_live/ped_e07/2,26,227.111,234.048,switch,Halloran Tea Room,Fifth Avenue Hat Shop,ST2,0,28340464,577e18b5b0705903de0d5191c4421f98d806ed812fdd44e7253a93fecbad2b1e
+pedestrian/gpt_live/ped_e07/3,20,135.494,142.587,switch,Halloran Tea Room,Fifth Avenue Hat Shop,ST2,0,28753514,5278ec60691216c9c549c903d800d0700a87a86e69b8749a3a21ac8a2ad436f5
+pedestrian/gpt_live/ped_e12/1,37,341.011,347.364,switch,Whitcomb Pharmacy,Pemberton Cafe,ST3,1,28766578,af70a612395b550907d1a00d06fd63cdeb1813e1f7a69e379e70ed188caa5215
+pedestrian/gpt_live/ped_e12/2,40,355.083,361.797,switch,Whitcomb Pharmacy,Pemberton Cafe,ST3,1,28834724,52132d42bf46afd95b45653bc46421178beeea7488135ce3b8a63370cd89e6b2
+pedestrian/gpt_live/ped_e15/1,27,294.349,300.604,switch,Hadley Bookshop,Fenwick Shoe Repair,ST3,0,28122928,afda824876f1185e422754ee8ee0560f27ec325d39967baf38c16badadc269b4
+pedestrian/gpt_live/ped_e15/3,25,232.256,239.043,switch,Hadley Bookshop,Fenwick Shoe Repair,ST3,1,28197978,2eab6189cc8b57bd96533a60447a305094203e3278b2d22fd593b862286c2333
+pedestrian/gpt_live/ped_h02/1,28,306.974,321.847,via,,The Carrington Hotel,,0,27510004,a2b62eb942e7d15918e3487da16bb776b3e65f1e152d52197c01548016144130
+pedestrian/gpt_live/ped_h05/1,34,389.007,395.354,switch,Pemberton Cafe,Third Avenue Bank,,0,28590546,5bc873cd0b810cb78b4134b277fbe03ace34a2baf019e5481de0f3354a3412c6
+pedestrian/gpt_live/ped_h05/2,42,431.062,437.945,switch,Pemberton Cafe,Third Avenue Bank,ST3,0,27517062,128f5d3e02bbad39d5da46c4a38fc0871abc6d061aed0f9e484111478965c8a7
+pedestrian/gpt_live/ped_h05/3,27,320.831,327.503,switch,Pemberton Cafe,Third Avenue Bank,ST3,0,28855944,e2be19ee567455d9ad82b3310cb8675af4d2a75d06ddb5b9f597f97a229274c4
+pedestrian/gpt_live/ped_h06/1,40,400.412,406.937,switch,Third Avenue Bank,Pemberton Cafe,ST2,1,28823514,6c5e975e837c2c5aae733bb86757f656e29cb84a314c12d6d92cc3c680498cab
+pedestrian/gpt_live/ped_h06/2,27,231.954,238.57,switch,Third Avenue Bank,Pemberton Cafe,ST2,0,28342728,a4c2282069e6dd0955a69e460cafb935eee8c348b24a63b771a56d8fcc4541dd
+pedestrian/gpt_live/ped_h06/3,48,543.053,549.72,switch,Third Avenue Bank,Pemberton Cafe,ST2,0,28796482,2673afaf440454be34fd7a52ba70989413f502935fab236caab7f4920833b168
+pedestrian/gpt_live/ped_m01/3,22,242.644,256.481,via,,Fifth Avenue Hat Shop,,0,26517070,d57d21d7cee6aae4ac130c2e469e0a68326578cc3385b7c8b4fc99fe93a55535
+pedestrian/gpt_live/ped_m04/1,50,582.09,588.684,switch,Corliss Bakery,Whitcomb Pharmacy,ST3,0,28831690,fcabf7dc5881991dd8d16723ce8609dcf3ffc0e1d923ccc4103a150d6cd01b4a
+pedestrian/gpt_live/ped_m04/2,52,512.169,518.762,switch,Corliss Bakery,Whitcomb Pharmacy,ST3,0,28836726,f0bf7517c60e8e1e2ce7dd80b8b72b8b7016555af01f669a90bf4df93e626e3c
+pedestrian/gpt_live/ped_m04/3,36,403.021,409.966,switch,Corliss Bakery,Whitcomb Pharmacy,ST3,0,28159564,8fb3ff686a7b4ac140c1f1fb89da73c51ced35515a1b9f7fb055e9fa71181819
+pedestrian/gpt_live/ped_m04/3,37,410.085,416.763,switch,Corliss Bakery,Whitcomb Pharmacy,ST3,0,28159564,8fb3ff686a7b4ac140c1f1fb89da73c51ced35515a1b9f7fb055e9fa71181819
+pedestrian/gpt_live/ped_m05/2,63,464.796,471.755,switch,Third Avenue Bank,Whitcomb Pharmacy,ST3,1,28845928,ff298edff41ef1b2608d34ae38e6c5e4130a8cdd1d4bdc60bc93435f25c6fa17
+pedestrian/gpt_live/ped_m06/3,16,178.491,191.657,via,,Brandt Jewellers,,0,28104558,0c63593de8b692f5151fe30bf469f526351c03dbffc6ef5b90e7626695a3d592
+pedestrian/gpt_live/ped_m10/1,39,477.226,483.665,switch,Thornbury Florist,Halloran Tea Room,ST3,0,27964786,d300296f14d2ab3fbc7681ecf13da6066804f92957b2e9e1e19e2bd1bdad3618
+pedestrian/gpt_live/ped_m10/3,46,566.844,573.793,switch,Thornbury Florist,Halloran Tea Room,ST3,0,28809424,4f5ac048f37ddefe00f053213fa743004462c6417dc079f4dd3dde7961810346
+pedestrian/no_vision/ped_e03/1,25,232.733,239.332,switch,Halloran Tea Room,Fenwick Shoe Repair,ST2,0,28983678,cb53831c5e98afa5cda3d5acad5fdb377268b82d743dc875faea8ff341689975
+pedestrian/no_vision/ped_e07/1,16,159.311,165.832,switch,Halloran Tea Room,Fifth Avenue Hat Shop,ST2,0,29017928,43975710d9e2d749fdaa31f2137676907615c47cca370a40c5bcf0a8d49aef4e
+pedestrian/no_vision/ped_e15/1,36,417.988,424.307,switch,Hadley Bookshop,Fenwick Shoe Repair,ST3,0,28917282,04d0211ac1188d1aaae84bc0924c0a0688b0ca24fd3ced61b2d44540c86ce979
+pedestrian/no_vision/ped_e15/3,38,356.371,362.901,switch,Hadley Bookshop,Fenwick Shoe Repair,ST3,0,26101992,f2d462626c6f915274b8751e16b8acc85d557bd7eb79a0a921766c7529b79967
+pedestrian/no_vision/ped_h05/1,36,425.231,431.779,switch,Pemberton Cafe,Third Avenue Bank,ST3,0,28525212,059f2402d8c11a35380d461ae5a7287759160ddc1bba62a863794fd1dba45036
+pedestrian/no_vision/ped_h05/1,42,453.924,460.178,switch,Pemberton Cafe,Third Avenue Bank,ST3,0,28525212,059f2402d8c11a35380d461ae5a7287759160ddc1bba62a863794fd1dba45036
+pedestrian/no_vision/ped_h06/1,26,289.629,295.792,switch,Third Avenue Bank,Pemberton Cafe,ST2,0,28075490,0a0d43f928f0bedc242cd4508b380dd63824cc4103a53c98ac14fe50dfbb11f0
+pedestrian/no_vision/ped_h06/2,31,493.421,500.075,switch,Third Avenue Bank,Pemberton Cafe,ST2,0,28763220,92651644cd035fd59a8d35383d5cf4944b781b2c6f187d7a919f2dd016f1a8a6
+pedestrian/no_vision/ped_m01/2,25,255.526,268.899,via,,Fifth Avenue Hat Shop,,0,27509792,0da0dcc7a47a8dd6cbefbf4553e29497a1f5b3fb8b1e56f3d6281deb70062df0
+pedestrian/no_vision/ped_m04/3,28,278.654,290.622,via,,Corliss Bakery,,0,28153694,556ce007ec38708cec4241bd7a00f717b83b9d526502d4b74f9082d745ff68ef
+pedestrian/no_vision/ped_m04/3,46,542.356,548.921,switch,Corliss Bakery,Whitcomb Pharmacy,,0,28153694,556ce007ec38708cec4241bd7a00f717b83b9d526502d4b74f9082d745ff68ef
+pedestrian/no_vision/ped_m10/1,47,546.864,553.372,switch,Thornbury Florist,Halloran Tea Room,ST3,0,28921558,82f6eed56ad9cbe07fb43583d2c48201abdff92182dd2bcdbde1252c915366e2
+pedestrian/open_cascaded/ped_e07/1,13,222.77,229.217,switch,Halloran Tea Room,Fifth Avenue Hat Shop,ST2,0,28622754,6aa0b2c8e9b6b99b8ec98b9284e9df818a1a27ded039703a1fb46085def36e30
+pedestrian/open_cascaded/ped_e07/3,14,239.227,245.515,switch,Halloran Tea Room,Fifth Avenue Hat Shop,ST2,0,28787728,2dfb6eb21958ac9f37ee705106cc866009f90e829b452c06e90e56bb89859348
+pedestrian/open_cascaded/ped_h05/2,30,514.91,521.064,switch,Pemberton Cafe,Third Avenue Bank,ST3,0,28746686,6f081f8edc7b9c2c31ca65e356987147b80900474ea037c99f85569eb869b04b
+pedestrian/open_cascaded/ped_h06/3,14,293.402,299.587,switch,Third Avenue Bank,Pemberton Cafe,ST2,0,28727194,a409227922c27cc7e84f4ea3369210785a4e2cab928c8fb85bf102260fa90650
+pedestrian/open_cascaded/ped_m06/3,13,290.512,302.522,via,,Brandt Jewellers,,0,28870154,8cea439a4634cc9575b6a70b397798790f089a81c2e4079386c8293a3b8ccfa3
+pedestrian/realtime_venus/ped_e03/1,57,561.435,567.718,switch,Halloran Tea Room,Fenwick Shoe Repair,ST2,0,28849336,2b949a399b81b00bca8386435169496b05dd5d65b321135203319b3582b0a5f2

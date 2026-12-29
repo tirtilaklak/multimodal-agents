@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "Please cite this report and cite the DuplexWorld-Omni release separately."
+title: "Which Destination Counts? Scoring a Change of Plan in DuplexWorld-Omni"
+type: software
+version: "1.0.0"
+date-released: 2026-12-28
+authors:
+  - family-names: Ozdem
+    given-names: Musa Emin
+    affiliation: ScienceToStartup
+    orcid: "https://orcid.org/0009-0002-9130-9101"
+repository-code: "https://github.com/tirtilaklak/multimodal-agents"
+url: "https://sciencetostartup.com/research/multimodal-agents/"
+license: MIT
+keywords:
+  - multimodal agents
+  - navigation
+  - duplex voice
+  - DuplexWorld-Omni
+  - task evaluation
+abstract: >-
+  A walker asks for a shoe repair shop instead of a bookshop. When the call ends, which destination should count toward a navigation score? In DuplexWorld-Omni, the arrival check follows the revised stop. The allowance for partial progress reads the original stop from the task file. This report examines all 1,196 scored pedestrian walks in the public release. In 57 walks the simulator recorded a change of destination. Holding the track, start time and grading rule fixed, substituting the recorded stop changed six decisions across five tasks. Five walks gained credit and one lost it. All six changes persisted when measurement began at the end of the spoken correction. Raising the threshold from one half to 55 percent left six passes under each calculation, with no overlap between the two sets. At the published threshold, none of the 13 walks passing either calculation earned the benchmark's separate credit for reaching the revised stop. All eight that earned that credit failed both calculations. The task files, stage records and positions reproduce the score changes. Audio corroborates the requests. These results measure the sensitivity of a score on fixed recordings. They cannot tell us whether a different assistant would get the walker there.
+preferred-citation:
+  type: report
+  title: "Which Destination Counts? Scoring a Change of Plan in DuplexWorld-Omni"
+  authors:
+    - family-names: Ozdem
+      given-names: Musa Emin
+      affiliation: ScienceToStartup
+      orcid: "https://orcid.org/0009-0002-9130-9101"
+  institution:
+    name: ScienceToStartup
+  year: 2026
+  version: "1.0"
+  doi: "10.5281/zenodo.25740065"
+  url: "https://sciencetostartup.com/research/multimodal-agents/"
+references:
+  - type: data
+    title: "DuplexWorld-Omni"
+    authors:
+      - name: Centific Research Lab
+    year: 2026
+    version: "a406fc73bb1ec599430eed0d20b59eb8ec7ff705"
+    url: "https://huggingface.co/datasets/CentificResearchLab/duplex-world-omni/tree/a406fc73bb1ec599430eed0d20b59eb8ec7ff705"

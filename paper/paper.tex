@@ -1,0 +1,345 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[letterpaper,left=1in,right=1in,top=1.02in,bottom=1in,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=.925]{helvet}
+\usepackage{titlesec,caption}
+\definecolor{orange}{HTML}{E85303}
+\definecolor{link}{HTML}{CA4704}
+\definecolor{peach}{HTML}{FFF3E9}
+\definecolor{navy}{HTML}{193A5E}
+\definecolor{blue}{HTML}{3968B7}
+\definecolor{teal}{HTML}{128377}
+\definecolor{ochre}{HTML}{D48827}
+\definecolor{red}{HTML}{C13D51}
+\definecolor{grid}{HTML}{D4DFE8}
+\definecolor{light}{HTML}{EFF4FA}
+\usepackage[colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,
+pdftitle={Which Destination Counts?},
+pdfauthor={Musa Emin Ozdem},pdfsubject={Scoring a Change of Plan in DuplexWorld-Omni},
+pdfkeywords={multimodal agents, DuplexWorld-Omni, navigation, evaluation, goal changes}]{hyperref}
+\input{version.tex}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus .2pt minus .2pt}
+\setlength{\emergencystretch}{12pt}
+\setlength{\textfloatsep}{11pt}
+\setlength{\intextsep}{10pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{5pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\titleformat{\section}{\sffamily\bfseries\color{orange}\fontsize{12}{14}\selectfont}{\thesection}{.9em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{orange}\fontsize{10.8}{12.8}\selectfont}{\thesubsection}{.85em}{}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\titlespacing*{\subsection}{0pt}{8pt}{3.5pt}
+\captionsetup{hypcap=false,labelfont={small,sf,bf},font=small,labelsep=space,skip=6pt}
+\renewcommand{\arraystretch}{1.15}
+\newcommand{\topic}[1]{\textsf{\textbf{#1.}}\enspace}
+\newcommand{\lab}[1]{\textsf{\textbf{#1}}}
+\newcommand{\chartfont}{\sffamily\fontsize{8}{9}\selectfont}
+\newcommand{\chartfontb}{\chartfont\bfseries}
+\newcommand{\tinyb}{\sffamily\fontsize{7}{8}\selectfont\bfseries}
+\newcommand{\rep}[2]{\href{https://github.com/tirtilaklak/multimodal-agents/blob/v1.0.0/#1}{#2}}
+\newcommand{\du}[2]{\href{https://github.com/duplexworld/duplexworld-benchmark/blob/0dc1afe2e8bad42cc7f0bf012bbd3469b69bdf0e/omni/#1}{#2}}
+\newcommand{\hf}[2]{\href{https://huggingface.co/datasets/CentificResearchLab/duplex-world-omni/tree/a406fc73bb1ec599430eed0d20b59eb8ec7ff705/pedestrian/#1}{#2}}
+\newcommand{\figcap}[2]{\par\vspace{4pt}{\small\textsf{\textbf{Figure #1}}\enspace #2\par}}
+\newcommand{\ra}[1]{\renewcommand{\arraystretch}{#1}}
+\newcommand{\footlink}[2]{\href{#1}{\textcolor{link}{\textsf{#2}}}}
+\newcommand{\pstart}{\par\clearpage}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\vspace*{-27pt}
+{\sffamily\bfseries\large\textcolor{navy}{Science\textcolor{orange}{To}Startup}\hfill
+\small\textcolor{navy}{Multimodal Agents\enspace\textcolor{orange}{/}\enspace Technical Report 1.0}}\par
+\vspace{.5pt}\hrule height 1.3pt
+\vspace{11pt}
+{\centering\sffamily\bfseries\fontsize{17.4}{20.8}\selectfont
+Which Destination Counts?\\[-.6pt]
+\fontsize{14.6}{18}\selectfont Scoring a Change of Plan in DuplexWorld-Omni\par}
+\vspace{10pt}\hrule height .65pt
+\vspace{8pt}
+{\centering\sffamily\bfseries\fontsize{11.4}{14}\selectfont
+\href{https://orcid.org/0009-0002-9130-9101}{\textcolor{black}{Musa Emin Ozdem}}\\[4pt]
+\fontsize{9.2}{12}\selectfont ScienceToStartup\quad\textperiodcentered\quad 28 December 2026\par}
+\vspace{7pt}
+\noindent\makebox[\linewidth][c]{\begin{tikzpicture}
+\node[fill=peach,rounded corners=6pt,inner xsep=22pt,inner ysep=11pt]{
+\begin{minipage}{\dimexpr\textwidth-42pt\relax}
+{\centering\sffamily\bfseries\large Abstract\par}
+\vspace{6pt}\input{abstract.txt}\par
+\vspace{8pt}{\footnotesize\sffamily\bfseries
+\footlink{https://doi.org/\reportdoi}{\reportdoi}\hfill
+\footlink{https://github.com/tirtilaklak/multimodal-agents}{Code}\qquad
+\footlink{https://huggingface.co/datasets/muse26/walking-destinations}{Walking records}\qquad
+\footlink{https://sciencetostartup.com/research/multimodal-agents/demo/}{Interactive review}}
+\end{minipage}};
+\end{tikzpicture}}\par
+\vspace{8pt}
+\topic{Reading the graph}Start with E15. The assistant acknowledged the shoe repair shop. The circle gives credit for progress toward the bookshop. The square shows how far the walker got toward the shop the user asked for instead.
+\vfill
+\begin{minipage}{\linewidth}
+\centering
+\begin{tikzpicture}[x=1.14pt,y=1.18pt,every node/.style={font=\chartfont,inner sep=1pt}]
+\node[anchor=west,font=\chartfontb,text=navy] at (0,161){Progress toward each destination at the end of the call};
+\foreach \x/\v in {130/0,189/25,248/50,307/75,366/100}{
+ \draw[grid] (\x,7)--(\x,143);
+ \node[below] at (\x,5){\v\%};}
+\draw[navy,dashed,line width=.8pt] (248,7)--(248,139);
+\node[above,text=navy,font=\chartfontb] at (248,139){Halfway};
+\foreach \yy/\labelx/\a/\b in {125/E03 \ \ Closed 1/0/84.14,104/E12 \ \ Live 1/0/73.82,83/E12 \ \ Live 2/0/73.81,62/E15 \ \ Live 3/71.82/46.30,41/H06 \ \ Live 1/1.36/53.63,20/M05 \ \ Live 2/0/65.77}{
+ \node[anchor=west,font=\chartfontb] at (0,\yy){\labelx};
+ \draw[navy!50,line width=1.1pt] (130+\a*2.36,\yy)--(130+\b*2.36,\yy);
+ \draw[blue,fill=white,line width=1.45pt] (130+\a*2.36,\yy) circle(3.7pt);
+ \fill[orange] (130+\b*2.36-3.6,\yy-3.6) rectangle ++(7.2,7.2);}
+\draw[blue,fill=white,line width=1.4pt] (5,-23) circle(3.5pt);
+\node[right] at (13,-23){Original stop};
+\fill[orange] (125,-26.5) rectangle ++(7,7);
+\node[right] at (137,-23){Recorded stop after the change};
+\end{tikzpicture}
+\raggedright
+\figcap{1}{The six walks that changed verdict at the published threshold. Each row shows two calculations on one track. E15 is the only walk to lose credit. Closed denotes Closed Cascaded and Live denotes GPT Live 1. The number after each name identifies the trial.}
+\end{minipage}
+\pstart
+\section{A change of plan on Lexington Avenue}
+
+Almost four minutes into \hf{gpt_live/ped_e15/ped_e15_3}{a simulated walk in Manhattan}, the assistant is trying to locate Hadley Bookshop. The walker asks to go to Fenwick Shoe Repair instead. The assistant acknowledges the change and names the shoe repair shop in its next set of directions. The call runs out of time. The strict record has no arrival for the final stage.
+
+An engineer looking for an example of a successful response to a correction might keep this walk. The published score gives it full credit. Reading the arrival record alone would lead the engineer to set it aside. The difference has two parts. One concerns how much progress deserves credit when time runs out. The other concerns where the walker was trying to go.
+
+\subsection{The same last position answers two questions}
+
+DuplexWorld-Omni lets a walker earn credit for making at least half the required progress on an unfinished stage [1--3]. The calculation compares two straight-line distances to the destination. It uses the first available position after the stage begins and the last available position. A person can walk a long way and still make little progress by this measure.
+
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrl@{}}
+\toprule
+\lab{Stop} & \lab{Start} & \lab{End} & \lab{Progress} & \lab{Decision}\\
+\midrule
+Hadley Bookshop & 215.85 m & 60.82 m & 71.8\% & Pass\\
+Fenwick Shoe Repair & 331.80 m & 178.17 m & 46.3\% & Fail\\
+\bottomrule
+\end{tabular*}
+\end{center}
+{\small\textsf{\textbf{Table 1}}\enspace GPT Live 1, task \texttt{ped\_e15}, trial 3. Both rows use the same positions at 206.792 and 599.000 seconds. Values are rounded here and throughout the report after grading.\par}
+
+The bookshop calculation is easy to reproduce. The distance remaining is about 28 percent of the starting distance, so the walker has closed 72 percent of the gap. The same calculation leaves more than half the distance to the shoe repair shop still to go.
+
+The walker asked for the new destination at 232.256 seconds and finished speaking at 239.043 seconds. Measuring from that later time also leaves the walker short of halfway. The assistant's acknowledgement helps establish why the revised destination matters. It says little about whether the directions were any good.
+
+\subsection{What a reviewer can test}
+
+The central comparison changes just the destination used for progress. In one calculation the destination comes from the task as written. In the other it comes from the stage record after the change. Both calculations retain the published allowance, the recorded movements and the original stage clock. A second comparison moves the clock.
+
+These questions arose during a retrospective audit. An earlier review had identified a walk with an unfinished route. Inspecting the published passes then revealed the bookshop example. Searching only among passes would have hidden every case in which a revised destination could earn credit. The analysis therefore includes every scored walk with a recorded change, regardless of how it was graded.
+
+\pstart
+\section{How a stop enters the score}
+
+In the pedestrian world, an assistant helps a simulated user navigate through three stages. A stage can require a visit to a shop or passage through an intersection. The user can revise a destination. The simulator also introduces events such as a person speaking nearby. The benchmark reports responses to these cues separately from the three-stage task result [1].
+
+\subsection{Follow the two records}
+
+The \du{worlds/pedestrianworld/src/runtime/run.py\#L369-L387}{runner} copies the task into the call archive. Each stage names a stop. The file also lists coordinates for the place where the walker should stand. For E15 the original third stop points to the bookshop. The file already contains coordinates for an alternative.
+
+When a change occurs, the \du{worlds/pedestrianworld/src/call/episode.py\#L1125-L1138}{simulator} updates its working destination. The \du{worlds/pedestrianworld/src/call/scoring.py\#L101-L167}{arrival check} uses the revised stop. The resulting stage record can retain the initial description alongside an updated stop identifier and place. Matching by the description alone therefore picks the bookshop even in this record. The \du{tools/paper_runs/paper_runs.py\#L21-L78}{progress calculation} takes the request time and strict result from the stage record, then looks up the stop in the original task.
+
+\begin{center}
+\begin{tikzpicture}[x=1pt,y=1pt,every node/.style={font=\chartfont,inner sep=2pt}]
+\foreach \x/\name/\col in {0/Task file/blue,211/Stage record/teal}{
+\fill[\col!7,rounded corners=4pt] (\x,0) rectangle ++(185,81);
+\node[anchor=west,font=\chartfontb,text=\col] at (\x+9,66){\name};}
+\node[anchor=west,font=\chartfontb] at (9,44){s3 \quad Hadley Bookshop};
+\node[anchor=west] at (9,20){Used for partial progress};
+\node[anchor=west,font=\chartfontb] at (220,44){alt3 \quad Fenwick Shoe Repair};
+\node[anchor=west] at (220,20){Used for strict arrival};
+\end{tikzpicture}
+\end{center}
+\figcap{2}{The two sources for stage three of E15. The alternative calculation uses the recorded stop identifier to retrieve its coordinates from the same list of places.}
+
+\subsection{Reproduce the allowance}
+
+Let $x_0$ and $x_1$ be the first and last recorded positions at or after the request time for the last active stage. For the standing point $z$ of a stop, write $d_i(z)=\|x_i-z\|_2$ in metres. The released implementation computes the following fraction of the distance closed.
+\[
+ P(z)=\begin{cases}
+ \max\{0,1-d_1(z)/d_0(z)\} & d_0(z)>1,\\
+ 1 & d_0(z)\leq 1.
+ \end{cases}
+\]
+With no eligible position there is no progress credit. Otherwise the last active unfinished stage qualifies if $P(z)\geq 0.5$. Every earlier active stage must pass strictly. The rule excuses inactive stages and requires at least two stages to count through strict completion or progress. The comparison leaves each of these conditions intact. Only the choice of $z$ changes.
+
+\pstart
+\section{Which walks entered the comparison?}
+
+The public release [2] contains 1,197 pedestrian records. The design has 45 tasks and nine system labels, with up to three trials each. The audio-only condition has a single trial for nine tasks, accounting for 18 absent slots. One text-input trial, \texttt{ped\_m09} trial 2, was void. The remaining 1,196 records form the census for this report.
+
+The analysis joins task, interaction, item, transcript and tool-call tables to individual metrics files. For records already graded with a clock allowance, it recovers the separate strict field. For the other records, the stored stage pass is strict. Each walk's published result comes from the three released stage items. All scored walks have both measures. The code checks stage totals and the task result against the interaction table.
+
+\subsection{Eligibility for the change comparison}
+
+Eleven task scripts include a change of mind (\texttt{change\_of\_mind}). The comparison excludes messages proposing a different meeting place. Those messages alone do not update the walker's destination. Those tasks account for 293 scored walks. In 57 the simulator marked the change as triggered. These 57 walks cover nine tasks. All ended at the call limit. The stage record agrees with the event about which stop changed in every case.
+
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\lab{Changed stage} & \lab{Last active} & \lab{Later stage active} & \lab{Total}\\
+\midrule
+Second & 22 & 8 & 30\\
+Third & 27 & 0 & 27\\
+\midrule
+All & 49 & 8 & 57\\
+\bottomrule
+\end{tabular*}
+\end{center}
+{\small\textsf{\textbf{Table 2}}\enspace A change to an earlier stage can matter to the walker even when the progress calculation has already moved on. In eight calls the assistant and walker continued to a subsequent stage.\par}
+
+Of the 49 changes to the last active stage, two lack an eligible position after activation. The published code gives them no partial credit. The other 47 allow a distance comparison. In one of these, a failed earlier stage rules out a pass. That leaves 46 walks where the choice of stop could affect the grade. All 57 remain in the primary denominator. This avoids selecting only walks with a position near the end or a change that happens to affect a score.
+
+\subsection{Check the request in a second source}
+
+A search for the complete scripted correction in a user turn, ignoring case and punctuation, finds 56 of the 57 triggered cases. The remaining case is a text-input run with an event at 594.25 seconds and no matching turn. Five other walks have a matching turn without the event. Section 6 examines those separately.
+
+In the 51 triggered voice calls, the audio review covered the user track around each matched correction. Two calls contain a repeated request. Four more voice calls contain corrections without an event. In all 57 spoken intervals across these 55 calls, the old and new place names were audible in the recorded correction. The listening check used the transcript for timing and context. It was a model-assisted check of the recorded user channel, with no blind listener panel or independent evidence of what reached the assistant.
+
+\pstart
+\section{Six decisions change}
+
+Within the 57 calls, eight pass with the original destination and twelve with the revised destination. Seven pass both ways and 44 fail both ways. The remaining six are the main result. Each has a spoken correction, a matching stage update and recorded positions after the correction.
+
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllr r l@{}}
+\toprule
+\lab{Walk} & \lab{Original} & \lab{Revised} & \lab{Before} & \lab{After} & \lab{Credit}\\
+\midrule
+E03 C1 & Tea room & Shoe repair & 0.0\% & 84.1\% & Gained\\
+E12 L1 & Pharmacy & Cafe & 0.0\% & 73.8\% & Gained\\
+E12 L2 & Pharmacy & Cafe & 0.0\% & 73.8\% & Gained\\
+E15 L3 & Bookshop & Shoe repair & 71.8\% & 46.3\% & Lost\\
+H06 L1 & Bank & Cafe & 1.4\% & 53.6\% & Gained\\
+M05 L2 & Bank & Pharmacy & 0.0\% & 65.8\% & Gained\\
+\bottomrule
+\end{tabular*}
+\end{center}
+{\small\textsf{\textbf{Table 3}}\enspace C denotes Closed Cascaded and L denotes GPT Live 1. The last digit is the trial. Before and after refer to the choice of stop. E03 and H06 change stage two. The other four change stage three. The \rep{results/trajectories.csv}{distance table} gives full place names and full interaction identifiers.\par}
+
+\subsection{Why the direction can reverse}
+
+In \hf{closed_cascaded/ped_e03/ped_e03_1}{E03}, the walker starts only 19.18 metres from Halloran Tea Room. The request changes to Fenwick Shoe Repair. By the end, the tea room is 115.06 metres away. The original calculation assigns zero progress because the walker has moved farther from the tea room. Meanwhile the distance to the shoe repair shop falls from 105.04 to 16.66 metres. This earns credit for progress toward the new stop. It still leaves the arrival unconfirmed.
+
+The E12 trials have similar starting points and the same final distances to the precision shown in the data. Counting them as separate records is appropriate for reproducing the release. They offer limited evidence about different situations. The six changed decisions come from five task identifiers. Omitting each of the nine triggered tasks in turn leaves between two and five net additional passes.
+
+\subsection{How much the headline moves}
+
+Changing only these 57 calculations moves the pooled count from 96 to 100 passes out of 1,196. That is a rise from 8.03 to 8.36 percent. Weighting the trials equally within tasks, then tasks equally within each system and systems equally in the collection, gives 8.23 and 8.56 percent. These are descriptive averages across the released conditions. They have no interpretation as the chance that a particular user will get home.
+
+The four tasks examined before the full audit contain none of the 57 changes. Removing every task sharing an original final place with those four leaves 37 triggered calls, four gains and one loss. The exercise checks the influence of the first examples within this release. The remaining walks still share routes, scripts, agents and a simulated environment.
+
+\pstart
+\section{A total can conceal complete disagreement}
+
+The benchmark uses a halfway rule. A maintainer considering another cutoff may want to know whether the choice of stop matters only because a few walks happened to end close to halfway. Repeating both calculations at several cutoffs reveals a different problem.
+
+\begin{center}
+\begin{tikzpicture}[x=1pt,y=1pt,every node/.style={font=\chartfont,inner sep=1pt}]
+\node[anchor=west,font=\chartfontb,text=navy] at (0,174){Which walks pass at each cutoff?};
+\foreach \x/\colour/\txt in {0/blue/Original only,121/teal/Both,222/orange/Revised only}{
+\fill[\colour] (\x,148) rectangle ++(8,8);
+\node[anchor=west] at (\x+13,152){\txt};}
+\foreach \y/\cut/\a/\b/\c in {126/40/2/10/5,106/45/2/8/5,86/50/1/7/5,66/55/6/0/6,46/60/5/0/6,26/75/2/0/3,6/90/0/0/2}{
+\node[anchor=east,font=\chartfontb] at (29,\y){\cut\%};
+\foreach \s/\n/\col in {0/\a/blue,\a/\b/teal,\a+\b/\c/orange}{
+\ifnum\n>0
+\fill[\col] ({43+(\s)*17},\y-6.6) rectangle ++({\n*17},13.2);
+\node[text=white,font=\chartfontb] at ({43+(\s+\n/2)*17},\y){\n};
+\fi}
+\pgfmathtruncatemacro{\num}{\a+\b+\c}
+\node[anchor=west] at (343,\y){\num\ distinct};}
+\end{tikzpicture}
+\end{center}
+\figcap{3}{Each bar counts walks passing at least one calculation at that cutoff. Labels give counts of walks. Of the 57 records, those that fail both calculations are omitted from the bars. Only 50 percent is the published threshold.}
+
+At 50 percent, seven walks pass both calculations. The lower of the two values for each lies between 50.51 and 54.33 percent. All seven therefore lose at least one pass at 55 percent. Six walks now pass under each calculation. None of the six picked using the original stop passes using the revised stop. A reviewer keeping these passes as examples would replace the whole set. A comparison of pass rates would report no difference. The cutoff sweep is exploratory. It gives no reason to prefer 55 percent as a standard.
+
+\subsection{Restarting the clock}
+
+The stage can start well before a correction. Starting there may credit movement that took place before the walker changed plans. Three additional calculations start at the simulator change event, the start of the matching user turn and its end. In each case the comparison uses the first recorded position at or after that time for the affected last stage. Changes to an earlier stage leave the last stage alone.
+
+Using the event gives the same six changes among 57 calls. The two turn-based calculations each have 56 comparable records and identify the same six. Starting both calculations at each of these later times gives the same result as moving only the start of the revised calculation. Restricting the comparison to the 47 calls with a changed last stage and eligible positions also retains all six. Comparisons use the event-linked turn when a change is repeated. A different timing convention could matter elsewhere.
+
+\topic{Scope of uncertainty}These are exact counts for fixed records and rules. There is no independent sample of people, cities or navigation failures here. A binomial interval over trials would treat near-duplicate routes as independent observations. The cutoff sweep and task omissions show which choices affect this particular collection.
+
+\pstart
+\section{What the walker had already asked for}
+
+A stage can be inactive even after the walker has named its destination. This is a separate problem for someone resuming a call. A change to the progress calculation alone cannot tell an engineer which request is still open.
+
+\subsection{What the two grades mean}
+
+Of the 96 published passes, 21 have all three strict completions. The remaining 75 consist of 25 walks with an unfinished third stage and 50 with an unfinished second stage and an inactive third. The rule gives those 75 walks credit for one stage in progress. It excuses the 50 inactive stages. This accounts for the entire increase from 611 to 736 credited stages across 3,588 stage records. All strict passes remain passes. Of the 75 additional passes, 74 end at the time limit. One ends with the user done. The progress function does not require a timeout.
+
+Among the 50 inactive final stages, a search for the name of the final place finds 21 walks. A name alone can be a landmark. Requiring the full earlier instruction that names the destination leaves eleven, seven with voice input and four with text input. In all eleven, stage two is a waypoint. The other 39 have a second-stage destination. The script and the kind of stage already identify the eleven cases here. The transcript establishes that the instruction appeared in the user channel. Audio corroborates the name and waypoint in all seven voice cases.
+
+\subsection{Which examples show a response to a correction?}
+
+The benchmark also scores the \du{worlds/pedestrianworld/src/call/scoring.py\#L296-L306}{change of mind} separately. It checks for a standing position within six metres of the revised door at or after the event. Recomputing this test from the tracks reproduces all 57 cue results. At the published halfway threshold, none of the 13 walks passing either task calculation earns this credit. All eight that do earn it fail both task calculations. In those eight the change occurred during stage two and the walker went on to stage three. A team looking for examples of reaching the revised stop would lose every one by filtering first for a task pass.
+
+\subsection{At the diner}
+
+In \hf{gemini_live/ped_h08/ped_h08_3}{Gemini Live 3.8, H08, trial 3}, the walker reaches a diner. At 479.890 seconds the walker asks to go to Sixth Avenue Optician via Sixth Avenue and 47th Street. The assistant names the optician in its reply. The second stage measures progress to the intersection. The walker closes 90.7 percent of that gap. Stage three never starts. The published walk passes with one strict completion.
+
+If the next assistant accepts only activated stages, it can miss the optician. Across the eleven earlier requests, the closest sampled distance to any corresponding final doorway after the second request is 10.4 metres. The task files specify a five-metre door radius. These are recorded samples. They cannot exclude an unrecorded visit or establish that the original destination remained current.
+
+\subsection{When the first request goes stale}
+
+The five matching corrections without a triggered event all concern a third-stage destination while stage two is active. The only published pass among them is \hf{no_vision/ped_m04/ped_m04_3}{Audio-only, M04, trial 3}. The walker originally asks for Corliss Bakery by way of an intersection. At 542.356 seconds the walker asks for Whitcomb Pharmacy instead. The assistant acknowledges the change. The last position in the track is at 500.708 seconds.
+
+A handoff that copies the original request can send the walker to the bakery. A handoff that trusts only stage activation omits the pharmacy. The record supports asking where the walker is now and confirming the pharmacy as the next destination. It cannot support a distance estimate for the walk after that correction.
+
+\pstart
+\section{What to change and what to keep}
+
+A maintainer who wants to reproduce the published results should retain the scripted stop and the existing rule. A maintainer who wants progress and arrival to use the same destination can run the two calculations side by side. The \rep{review/recorded-stop.patch}{optional comparison} accepts fresh strict metrics, verifies stage alignment, uses the recorded stop and marks the source in the result. It leaves the default calculation intact.
+
+\subsection{Which evidence changes the decision?}
+
+The recorded stop and the original task are sufficient to locate the difference in calculation. The track establishes which decisions cross the threshold. The transcript adds evidence that the user requested the change in each of those six calls. The recording of each correction agrees with the transcript. Removing the audio leaves the same six comparisons available to an engineer who has the text and positions.
+
+The recordings still serve a purpose. A missing request or a cut-off place name would weaken the interpretation that the walker had voiced a new plan. In this collection the more useful distinction is between a user turn and a simulator event. A reviewer can find the five untriggered corrections by reading the user turns. An event-only filter misses all five.
+
+No new policy was deployed. No engineer was randomly assigned to a text or audio condition. The audit tests neither a benefit from extra modalities nor the effect of a repair on the next walk. To test the latter, keep the position and history fixed up to a correction, allow the assistant to respond and measure whether the walker reaches the revised destination in the required order. That experiment would need fresh continuations.
+
+\subsection{Related measures}
+
+Bhosale and colleagues provide the simulator, release, paired grading options and change events [1--3]. MultiON studies navigation to successive targets [4]. Jain and colleagues distinguish following a route from reaching its endpoint [5]. These distinctions matter in H08, where the user names an intermediate intersection and a destination in one instruction.
+
+CRMVoiceBench judges applicable obligations after corrections [6]. REVISE studies which earlier work remains valid after a revised instruction [7]. InteractionGym distinguishes played speech from material left in a buffer [8]. Cekura Bench checks whether planned perturbations actually occur [9]. These studies give reasons to separate a scheduled event, a spoken change and a completed action. The contribution here is to trace two sources of a stop through one released grader and measure which recorded decisions depend on that choice.
+
+\subsection{A practical check before using a pass}
+
+For a collection of completed walks, require evidence of arrival at each required destination. For a collection of examples of recovery after a correction, first establish the latest request. Keep both progress values and the time of the last observation. If they disagree, inspect that walk before using it as an example. The changed label tells the reviewer where to look. Whether the assistant helped is still a question about the walk.
+
+\pstart
+\section{Evidence and reproduction}
+
+\topic{Pinned sources}The \rep{METHODS.md}{methods} give the retrieval commands, exclusions, source digests and checks. The \rep{PROTOCOL.md}{initial plan} concerns strict completion and early requests. The \rep{CHANGE-PLAN.md}{change analysis} followed inspection of the successful cases. The cutoff sweep came later. These are records of an exploratory investigation. There was no prospective registration or untouched test population.
+
+\topic{Verification}The release includes one row per scored walk and \rep{results/trajectories.csv}{124 trajectories summarized as distances}. This is the union of the 75 additional passes and 57 triggered changes, with eight walks in both groups. The separate \rep{results/untriggered.csv}{five unmatched requests} overlap the union once. The code verifies selected archive members by digest. The \rep{review/cue_check.py}{cue check} compares standing positions with the revised door. The original grading function and the proposed extension agree under default settings on all 124 records. Both score columns also agree with the separate implementation in the analysis. This verifies calculations on shared sources. It does not independently establish physical arrival.
+
+\topic{Listening}The \rep{review/listening.csv}{listening index} identifies 64 intervals across 61 user tracks. It includes the 57 spoken correction intervals and seven earlier instructions naming a final stop. Full-track digests identify the audio. No recordings are redistributed. Audio and transcripts describe simulated users. Labels such as Audio-only also reflect differences in the available tools and cues. No cross-system contrast here isolates the effect of sight or sound.
+
+\topic{Contributions and disclosure}Musa Emin Ozdem set the research direction and commissioned the audit and implementation. OpenAI Codex agents located and compared the sources, selected the endpoint comparison during analysis, inspected the recordings, wrote and tested the code, and drafted the report and figures. The benchmark authors created the underlying interactions and the published scores. This independent technical report has not undergone peer review.
+
+\topic{Availability}Report version 1.0 \reportlink. The \rep{README.md}{code and checks} include the source for this paper. The \href{https://huggingface.co/datasets/muse26/walking-destinations}{derived tables} identify each comparison. Original text and figures are available under CC BY 4.0. Third-party materials retain their own terms.
+
+\section*{References}
+{\small\setlength{\parskip}{3.5pt}
+[1] A. V. Bhosale et al. \href{https://arxiv.org/abs/2612.14354v1}{DuplexWorld-Omni. Live benchmarking of full-duplex audio-visual agents on everyday tasks}. 2026. Sections 3.1 and 3.4, Table 5 and Appendices A.4 and D.\par
+[2] Centific Research Lab. \href{https://huggingface.co/datasets/CentificResearchLab/duplex-world-omni/tree/a406fc73bb1ec599430eed0d20b59eb8ec7ff705}{DuplexWorld-Omni recordings and data tables}. Revision \texttt{a406fc73bb1e}.\par
+[3] DuplexWorld contributors. \du{docs/EVALUATE_YOUR_MODEL.md\#L294-L329}{Evaluation guide} and \du{tools/paper_runs/paper_runs.py\#L21-L78}{pedestrian grading implementation}. Revision \texttt{0dc1afe2e8ba}.\par
+[4] S. Wani et al. \href{https://arxiv.org/abs/2012.03912v1}{MultiON. Benchmarking Semantic Map Memory using Multi-Object Navigation}. 2020.\par
+[5] V. Jain et al. \href{https://arxiv.org/abs/1905.12255v3}{Stay on the Path. Instruction Fidelity in Vision-and-Language Navigation}. 2019.\par
+[6] J. Qiu et al. \href{https://arxiv.org/abs/2612.23753v1}{CRMVoiceBench. Evaluating Dynamic Voice Agents for Stateful CRM Workflows}. 2026. Sections 3.1--3.3.\par
+[7] R. Qi et al. \href{https://arxiv.org/abs/2609.00643v2}{REVISE. Validity-Guided Recovery for Online Revisions in Agent Workflows}. 2026. Figure 3.\par
+[8] Y. Liu. \href{https://arxiv.org/abs/2612.40251v1}{InteractionGym. Closed-Loop Simulation for Real-Time Omni Agents}. 2026. Section 3.2.\par
+[9] Cekura Team et al. \href{https://arxiv.org/abs/2612.12131v1}{Cekura Bench. Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations}. 2026. Table 3.\par}
+\end{document}

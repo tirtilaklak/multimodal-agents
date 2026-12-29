@@ -1,0 +1,20 @@
+interaction_id,reason
+pedestrian/no_vision/ped_e01/2,absent from release
+pedestrian/no_vision/ped_e01/3,absent from release
+pedestrian/no_vision/ped_e02/2,absent from release
+pedestrian/no_vision/ped_e02/3,absent from release
+pedestrian/no_vision/ped_e03/2,absent from release
+pedestrian/no_vision/ped_e03/3,absent from release
+pedestrian/no_vision/ped_e04/2,absent from release
+pedestrian/no_vision/ped_e04/3,absent from release
+pedestrian/no_vision/ped_e05/2,absent from release
+pedestrian/no_vision/ped_e05/3,absent from release
+pedestrian/no_vision/ped_e06/2,absent from release
+pedestrian/no_vision/ped_e06/3,absent from release
+pedestrian/no_vision/ped_e07/2,absent from release
+pedestrian/no_vision/ped_e07/3,absent from release
+pedestrian/no_vision/ped_e08/2,absent from release
+pedestrian/no_vision/ped_e08/3,absent from release
+pedestrian/no_vision/ped_e09/2,absent from release
+pedestrian/no_vision/ped_e09/3,absent from release
+pedestrian/no_audio/ped_m09/2,void: excluded from the paper's scores
