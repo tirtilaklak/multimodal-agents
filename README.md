@@ -9,6 +9,16 @@ In a simulated walk, a user asks for a shoe repair shop instead of a bookshop. T
 
 An engineer selecting examples of successful corrections has another option. The benchmark records whether the walker stood within six metres of the new door after the change. **All eight walks that earned that credit failed both task calculations.** Filtering for a task pass first removes every one.
 
+## Six walks where the destination changes the verdict
+
+[Follow-up analysis and checks](followup/README.md) · [Companion essay](https://musaeminozdem.com/writing/the-bookshop-and-the-shoe-repair-shop)
+
+OpenAI Codex agents prepared the follow-up for Musa Emin Ozdem. It has not had independent human review. The linked paper records the original contributions.
+
+[Eight studies of agent evaluation](https://sciencetostartup.com/research/agent-evaluation/)
+
+[SWE-CI](https://sciencetostartup.com/research/when-the-pass-count-holds/) · [SREGym](https://sciencetostartup.com/research/sre-incident-diagnosis/) · [RSIBench](https://sciencetostartup.com/research/recursive-self-improvement/) · [Ramsey checkpoints](https://sciencetostartup.com/research/scientific-discovery/) · [WebArena-Pro](https://sciencetostartup.com/research/computer-use/) · [DuplexWorld-Omni](https://sciencetostartup.com/research/multimodal-agents/) · [DivEMT and QE4PE](https://sciencetostartup.com/research/economically-valuable-knowledge-work/) · [MMLU-Pro debate](https://sciencetostartup.com/research/multi-agent-calibration/)
+
 ## The comparisons
 
 The study covers 1,196 scored pedestrian interactions. It uses the original benchmark’s published allowance for partial progress. Only the choice of destination changes in the main comparison. The simulated trajectories, stage activation times, strict results and all other conditions stay fixed.
@@ -85,8 +95,10 @@ Bhosale and colleagues created [DuplexWorld-Omni](https://arxiv.org/abs/2612.143
 - [Initial analysis plan](PROTOCOL.md), [trajectory checks](TRAJECTORY-PLAN.md) and [exploratory comparison](CHANGE-PLAN.md). These are design notes. Their digests identify the files and cannot certify the timing of discovery.
 - [Related studies and evidence](related/Reading.md). This includes alternatives considered while choosing the study.
 - [Report sources](paper/) and [BibTeX](paper/citation.bib). Compile with `tectonic paper.tex` from the paper directory. The archived PDF identifies the released rendering.
-- [Release file checksums](SHA256SUMS) and [licensing](LICENSE).
+- [Release file checksums](SHA256SUMS) and [licensing](NOTICE.md).
 
 Musa Emin Ozdem set the direction and commissioned the audit. Codex agents selected the comparison during analysis, inspected the records, implemented and checked the calculations, and drafted the report. This independent technical report has not undergone peer review.
 
 **Collaboration.** If you maintain a navigation simulator, please open an issue with a public trace where a destination changes after movement begins. Include the correction time, positions, intended destination and the rule you would apply. The next question is whether choosing a different response improves arrival on a fresh continuation. Keep private recordings and identifying information out of public issues.
+
+[Software license](LICENSE) · [Rights and attribution for other materials](NOTICE.md)
