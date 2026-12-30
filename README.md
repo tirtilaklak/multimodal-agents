@@ -3,6 +3,8 @@
 **Scoring a Change of Plan in DuplexWorld-Omni**
 [Musa Emin Ozdem](https://orcid.org/0009-0002-9130-9101) · ScienceToStartup · Technical report 1.0 · 28 December 2026
 
+**[Try a two-minute decision](https://sciencetostartup.com/research/tools/participate/navigation/)** Which walk reached the right door? This voluntary exercise uses a fictional case. Adults may try it once and keep their answer private.
+
 [Read the paper](paper/paper.pdf) · [Compare six walks](https://sciencetostartup.com/research/multimodal-agents/demo/) · [Browse the data](https://huggingface.co/datasets/muse26/walking-destinations) · [Report DOI](https://doi.org/10.5281/zenodo.25740065) · [Cite](CITATION.cff)
 
 In a simulated walk, a user asks for a shoe repair shop instead of a bookshop. The assistant acknowledges the change. The call ends. Measuring progress toward the bookshop gives the walk full credit. Measuring toward the shoe repair shop leaves the same walker short of halfway.
@@ -102,3 +104,9 @@ Musa Emin Ozdem set the direction and commissioned the audit. Codex agents selec
 **Collaboration.** If you maintain a navigation simulator, please open an issue with a public trace where a destination changes after movement begins. Include the correction time, positions, intended destination and the rule you would apply. The next question is whether choosing a different response improves arrival on a fresh continuation. Keep private recordings and identifying information out of public issues.
 
 [Software license](LICENSE) · [Rights and attribution for other materials](NOTICE.md)
+
+## Source check · 30 December 2026
+
+The six selected tracks reproduce five upward crossings and one downward crossing of 50% progress when the destination changes. In E15, trial 3, progress falls from 71.8% to 46.3%.
+
+[Original source](https://huggingface.co/datasets/CentificResearchLab/duplex-world-omni/tree/a406fc73bb1ec599430eed0d20b59eb8ec7ff705/pedestrian) · [Check the calculation](https://sciencetostartup.com/research/tools/evidence/#multimodal-agents) · [Study plan](https://sciencetostartup.com/research/tools/participate/protocol/)
