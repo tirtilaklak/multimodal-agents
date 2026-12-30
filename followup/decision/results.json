@@ -1,0 +1,478 @@
+{
+  "changes": 57,
+  "missing_samples": 2,
+  "later_stage": {
+    "review": 8,
+    "found": 8,
+    "missed": 0,
+    "other": 0
+  },
+  "hits_by_positive_task": [
+    3,
+    5
+  ],
+  "seconds_from_first_hit_to_next_stage": [
+    0.0593,
+    56.512
+  ],
+  "scripted": {
+    "half": {
+      "review": 8,
+      "found": 0,
+      "missed": 8,
+      "other": 8
+    },
+    "any_positive": {
+      "review": 29,
+      "found": 3,
+      "missed": 5,
+      "other": 26
+    },
+    "zero": {
+      "review": 54,
+      "found": 8,
+      "missed": 0,
+      "other": 46
+    },
+    "fewest_reviews_by_hits": {
+      "0": 0,
+      "1": 12,
+      "2": 13,
+      "3": 16,
+      "8": 54
+    },
+    "distinct_selections_high_to_low": [
+      {
+        "review": 0,
+        "found": 0,
+        "missed": 8,
+        "other": 0
+      },
+      {
+        "review": 1,
+        "found": 0,
+        "missed": 8,
+        "other": 1
+      },
+      {
+        "review": 2,
+        "found": 0,
+        "missed": 8,
+        "other": 2
+      },
+      {
+        "review": 3,
+        "found": 0,
+        "missed": 8,
+        "other": 3
+      },
+      {
+        "review": 4,
+        "found": 0,
+        "missed": 8,
+        "other": 4
+      },
+      {
+        "review": 5,
+        "found": 0,
+        "missed": 8,
+        "other": 5
+      },
+      {
+        "review": 6,
+        "found": 0,
+        "missed": 8,
+        "other": 6
+      },
+      {
+        "review": 7,
+        "found": 0,
+        "missed": 8,
+        "other": 7
+      },
+      {
+        "review": 8,
+        "found": 0,
+        "missed": 8,
+        "other": 8
+      },
+      {
+        "review": 9,
+        "found": 0,
+        "missed": 8,
+        "other": 9
+      },
+      {
+        "review": 10,
+        "found": 0,
+        "missed": 8,
+        "other": 10
+      },
+      {
+        "review": 11,
+        "found": 0,
+        "missed": 8,
+        "other": 11
+      },
+      {
+        "review": 12,
+        "found": 1,
+        "missed": 7,
+        "other": 11
+      },
+      {
+        "review": 13,
+        "found": 2,
+        "missed": 6,
+        "other": 11
+      },
+      {
+        "review": 14,
+        "found": 2,
+        "missed": 6,
+        "other": 12
+      },
+      {
+        "review": 15,
+        "found": 2,
+        "missed": 6,
+        "other": 13
+      },
+      {
+        "review": 16,
+        "found": 3,
+        "missed": 5,
+        "other": 13
+      },
+      {
+        "review": 17,
+        "found": 3,
+        "missed": 5,
+        "other": 14
+      },
+      {
+        "review": 18,
+        "found": 3,
+        "missed": 5,
+        "other": 15
+      },
+      {
+        "review": 19,
+        "found": 3,
+        "missed": 5,
+        "other": 16
+      },
+      {
+        "review": 20,
+        "found": 3,
+        "missed": 5,
+        "other": 17
+      },
+      {
+        "review": 21,
+        "found": 3,
+        "missed": 5,
+        "other": 18
+      },
+      {
+        "review": 22,
+        "found": 3,
+        "missed": 5,
+        "other": 19
+      },
+      {
+        "review": 23,
+        "found": 3,
+        "missed": 5,
+        "other": 20
+      },
+      {
+        "review": 24,
+        "found": 3,
+        "missed": 5,
+        "other": 21
+      },
+      {
+        "review": 25,
+        "found": 3,
+        "missed": 5,
+        "other": 22
+      },
+      {
+        "review": 26,
+        "found": 3,
+        "missed": 5,
+        "other": 23
+      },
+      {
+        "review": 27,
+        "found": 3,
+        "missed": 5,
+        "other": 24
+      },
+      {
+        "review": 28,
+        "found": 3,
+        "missed": 5,
+        "other": 25
+      },
+      {
+        "review": 29,
+        "found": 3,
+        "missed": 5,
+        "other": 26
+      },
+      {
+        "review": 54,
+        "found": 8,
+        "missed": 0,
+        "other": 46
+      }
+    ]
+  },
+  "recorded": {
+    "half": {
+      "review": 12,
+      "found": 0,
+      "missed": 8,
+      "other": 12
+    },
+    "any_positive": {
+      "review": 34,
+      "found": 3,
+      "missed": 5,
+      "other": 31
+    },
+    "zero": {
+      "review": 54,
+      "found": 8,
+      "missed": 0,
+      "other": 46
+    },
+    "fewest_reviews_by_hits": {
+      "0": 0,
+      "1": 15,
+      "2": 16,
+      "3": 26,
+      "8": 54
+    },
+    "distinct_selections_high_to_low": [
+      {
+        "review": 0,
+        "found": 0,
+        "missed": 8,
+        "other": 0
+      },
+      {
+        "review": 1,
+        "found": 0,
+        "missed": 8,
+        "other": 1
+      },
+      {
+        "review": 2,
+        "found": 0,
+        "missed": 8,
+        "other": 2
+      },
+      {
+        "review": 3,
+        "found": 0,
+        "missed": 8,
+        "other": 3
+      },
+      {
+        "review": 4,
+        "found": 0,
+        "missed": 8,
+        "other": 4
+      },
+      {
+        "review": 5,
+        "found": 0,
+        "missed": 8,
+        "other": 5
+      },
+      {
+        "review": 6,
+        "found": 0,
+        "missed": 8,
+        "other": 6
+      },
+      {
+        "review": 7,
+        "found": 0,
+        "missed": 8,
+        "other": 7
+      },
+      {
+        "review": 8,
+        "found": 0,
+        "missed": 8,
+        "other": 8
+      },
+      {
+        "review": 9,
+        "found": 0,
+        "missed": 8,
+        "other": 9
+      },
+      {
+        "review": 10,
+        "found": 0,
+        "missed": 8,
+        "other": 10
+      },
+      {
+        "review": 11,
+        "found": 0,
+        "missed": 8,
+        "other": 11
+      },
+      {
+        "review": 12,
+        "found": 0,
+        "missed": 8,
+        "other": 12
+      },
+      {
+        "review": 13,
+        "found": 0,
+        "missed": 8,
+        "other": 13
+      },
+      {
+        "review": 14,
+        "found": 0,
+        "missed": 8,
+        "other": 14
+      },
+      {
+        "review": 15,
+        "found": 1,
+        "missed": 7,
+        "other": 14
+      },
+      {
+        "review": 16,
+        "found": 2,
+        "missed": 6,
+        "other": 14
+      },
+      {
+        "review": 17,
+        "found": 2,
+        "missed": 6,
+        "other": 15
+      },
+      {
+        "review": 18,
+        "found": 2,
+        "missed": 6,
+        "other": 16
+      },
+      {
+        "review": 19,
+        "found": 2,
+        "missed": 6,
+        "other": 17
+      },
+      {
+        "review": 20,
+        "found": 2,
+        "missed": 6,
+        "other": 18
+      },
+      {
+        "review": 21,
+        "found": 2,
+        "missed": 6,
+        "other": 19
+      },
+      {
+        "review": 22,
+        "found": 2,
+        "missed": 6,
+        "other": 20
+      },
+      {
+        "review": 23,
+        "found": 2,
+        "missed": 6,
+        "other": 21
+      },
+      {
+        "review": 24,
+        "found": 2,
+        "missed": 6,
+        "other": 22
+      },
+      {
+        "review": 25,
+        "found": 2,
+        "missed": 6,
+        "other": 23
+      },
+      {
+        "review": 26,
+        "found": 3,
+        "missed": 5,
+        "other": 23
+      },
+      {
+        "review": 27,
+        "found": 3,
+        "missed": 5,
+        "other": 24
+      },
+      {
+        "review": 28,
+        "found": 3,
+        "missed": 5,
+        "other": 25
+      },
+      {
+        "review": 29,
+        "found": 3,
+        "missed": 5,
+        "other": 26
+      },
+      {
+        "review": 30,
+        "found": 3,
+        "missed": 5,
+        "other": 27
+      },
+      {
+        "review": 31,
+        "found": 3,
+        "missed": 5,
+        "other": 28
+      },
+      {
+        "review": 32,
+        "found": 3,
+        "missed": 5,
+        "other": 29
+      },
+      {
+        "review": 33,
+        "found": 3,
+        "missed": 5,
+        "other": 30
+      },
+      {
+        "review": 34,
+        "found": 3,
+        "missed": 5,
+        "other": 31
+      },
+      {
+        "review": 54,
+        "found": 8,
+        "missed": 0,
+        "other": 46
+      }
+    ]
+  }
+}

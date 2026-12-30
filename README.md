@@ -11,6 +11,8 @@ In a simulated walk, a user asks for a shoe repair shop instead of a bookshop. T
 
 An engineer selecting examples of successful corrections has another option. The benchmark records whether the walker stood within six metres of the new door after the change. **All eight walks that earned that credit failed both task calculations.** Filtering for a task pass first removes every one.
 
+**[New analysis · Can a lower progress cutoff recover the walks that reached the new door?](followup/decision/README.md)** · [Reproduce offline](followup/decision/check.py)
+
 ## Six walks where the destination changes the verdict
 
 [Follow-up analysis and checks](followup/README.md) · [Companion essay](https://musaeminozdem.com/writing/the-bookshop-and-the-shoe-repair-shop)
