@@ -7,6 +7,8 @@
 
 **[Try a two-minute decision](https://sciencetostartup.com/research/tools/participate/navigation/)** Which walk reached the right door? This voluntary exercise uses a fictional case. Adults may try it once and keep their answer private.
 
+**[What if the next request interrupts the clock?](followup/arrival-check/)** Requiring a one-second stop before the next request left three of eight credited arrivals. All five other stops continued through the request. One walker stopped at both doors.
+
 [Read the paper](paper/paper.pdf) · [Compare six walks](https://sciencetostartup.com/research/multimodal-agents/demo/) · [Browse the data](https://huggingface.co/datasets/muse26/walking-destinations) · [Report DOI](https://doi.org/10.5281/zenodo.25740065) · [Cite](CITATION.cff)
 
 In a simulated walk, a user asks for a shoe repair shop instead of a bookshop. The assistant acknowledges the change. The call ends. Measuring progress toward the bookshop gives the walk full credit. Measuring toward the shoe repair shop leaves the same walker short of halfway.

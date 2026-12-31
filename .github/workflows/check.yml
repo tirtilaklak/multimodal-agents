@@ -16,6 +16,10 @@ jobs:
           persist-credentials: false
       - name: Check the decision analysis
         run: python3 -B followup/decision/check.py
+      - name: Verify arrival check
+        run: |
+          python3 -BO followup/arrival-check/check.py
+          python3 -BO followup/arrival-check/test_rule.py
       - name: Recompute results and verify release files
         run: |
           python3 -IB tests/test_release.py

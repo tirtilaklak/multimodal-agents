@@ -1,0 +1,9 @@
+interaction_id,next_request_s,old_start_s,old_end_s,new_start_s,new_end_s
+pedestrian/closed_cascaded/ped_e03/3,498.022,,,497.9167,545.9167
+pedestrian/closed_cascaded/ped_h06/3,429.601,,,423.5833,464.4167
+pedestrian/gemini_live/ped_h06/1,338.67,,,338.5833,358.0417
+pedestrian/gemini_live/ped_h06/2,333.853,,,333.75,356.75
+pedestrian/gpt_live/ped_e03/1,579.726,250.375,288.0833,579.6667,599.9583
+pedestrian/gpt_live/ped_e03/3,521.331,,,520.0,590.5
+pedestrian/gpt_live/ped_h06/2,414.06,,,414.0,461.6667
+pedestrian/no_vision/ped_h06/1,426.762,,,370.25,404.5833
