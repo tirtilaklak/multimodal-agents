@@ -3,6 +3,8 @@
 **Scoring a Change of Plan in DuplexWorld-Omni**
 [Musa Emin Ozdem](https://orcid.org/0009-0002-9130-9101) · ScienceToStartup · Technical report 1.0 · 28 December 2026
 
+[NIH contributors to the paper](CREDITS.md)
+
 **[Try a two-minute decision](https://sciencetostartup.com/research/tools/participate/navigation/)** Which walk reached the right door? This voluntary exercise uses a fictional case. Adults may try it once and keep their answer private.
 
 [Read the paper](paper/paper.pdf) · [Compare six walks](https://sciencetostartup.com/research/multimodal-agents/demo/) · [Browse the data](https://huggingface.co/datasets/muse26/walking-destinations) · [Report DOI](https://doi.org/10.5281/zenodo.25740065) · [Cite](CITATION.cff)

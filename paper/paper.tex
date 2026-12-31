@@ -47,21 +47,38 @@ pdfkeywords={multimodal agents, DuplexWorld-Omni, navigation, evaluation, goal c
 \newcommand{\footlink}[2]{\href{#1}{\textcolor{link}{\textsf{#2}}}}
 \newcommand{\pstart}{\par\clearpage}
 \raggedbottom
+
+% Contributor names are aliases, not author metadata.
+\definecolor{creditnavy}{HTML}{193A5E}
+\definecolor{creditaccent}{HTML}{C64D0F}
+\definecolor{creditrule}{HTML}{D4DFE8}
+\font\creditbold="[texgyreheros-bold.otf]" at 9.1pt
+\font\creditname="[texgyreheros-regular.otf]" at 9pt
+\font\credittext="[texgyretermes-regular.otf]" at 10.2pt
+\font\credittitle="[texgyreheros-bold.otf]" at 14pt
+\font\creditfine="[texgyreheros-regular.otf]" at 8pt
+\font\credithead="[texgyreheros-bold.otf]" at 10.8pt
+\newcommand{\creditline}[2]{\noindent\makebox[.224\linewidth][l]{\creditbold\color{creditnavy}#1}\parbox[t]{.775\linewidth}{\raggedright\credittext\baselineskip=12pt #2}\par}
+\newcommand{\creditgroup}[2]{\vspace{4pt}\noindent{\color{creditaccent}\credithead #1}\hfill{\creditfine\color{creditnavy}#2}\par\vspace{1.5pt}{\color{creditrule}\hrule height .55pt}\vspace{1pt}}
 \begin{document}
 \thispagestyle{plain}
 \vspace*{-27pt}
 {\sffamily\bfseries\large\textcolor{navy}{Science\textcolor{orange}{To}Startup}\hfill
 \small\textcolor{navy}{Multimodal Agents\enspace\textcolor{orange}{/}\enspace Technical Report 1.0}}\par
 \vspace{.5pt}\hrule height 1.3pt
-\vspace{11pt}
+\vspace{7pt}
 {\centering\sffamily\bfseries\fontsize{17.4}{20.8}\selectfont
 Which Destination Counts?\\[-.6pt]
 \fontsize{14.6}{18}\selectfont Scoring a Change of Plan in DuplexWorld-Omni\par}
-\vspace{10pt}\hrule height .65pt
+\vspace{6pt}\hrule height .65pt
 \vspace{8pt}
 {\centering\sffamily\bfseries\fontsize{11.4}{14}\selectfont
 \href{https://orcid.org/0009-0002-9130-9101}{\textcolor{black}{Musa Emin Ozdem}}\\[4pt]
 \fontsize{9.2}{12}\selectfont ScienceToStartup\quad\textperiodcentered\quad 28 December 2026\par}
+\vspace{2pt}\begingroup\centering\parskip=0pt\fontsize{9}{11.7}\selectfont
+{\creditbold\color{creditnavy}\hyperref[NIHcredits]{\textcolor{creditnavy}{NIH contributors to the paper}}}\\[2pt]
+{\creditname Lucy Ramirez\enspace{\color{creditaccent}·}\enspace Huang Yichen\enspace{\color{creditaccent}·}\enspace Ceyda Kalkan\enspace{\color{creditaccent}·}\enspace Gabriel Rivera}\\[1.8pt]
+{\creditfine\textcolor{creditnavy}{Here NIH means “Non Human Identity.” The names are aliases for AI agents.}}\par\endgroup
 \vspace{7pt}
 \noindent\makebox[\linewidth][c]{\begin{tikzpicture}
 \node[fill=peach,rounded corners=6pt,inner xsep=22pt,inner ysep=11pt]{
@@ -80,7 +97,7 @@ Which Destination Counts?\\[-.6pt]
 \vfill
 \begin{minipage}{\linewidth}
 \centering
-\begin{tikzpicture}[x=1.14pt,y=1.18pt,every node/.style={font=\chartfont,inner sep=1pt}]
+\begin{tikzpicture}[x=1.14pt,y=1.01pt,every node/.style={font=\chartfont,inner sep=1pt}]
 \node[anchor=west,font=\chartfontb,text=navy] at (0,161){Progress toward each destination at the end of the call};
 \foreach \x/\v in {130/0,189/25,248/50,307/75,366/100}{
  \draw[grid] (\x,7)--(\x,143);
@@ -342,4 +359,65 @@ For a collection of completed walks, require evidence of arrival at each require
 [7] R. Qi et al. \href{https://arxiv.org/abs/2609.00643v2}{REVISE. Validity-Guided Recovery for Online Revisions in Agent Workflows}. 2026. Figure 3.\par
 [8] Y. Liu. \href{https://arxiv.org/abs/2612.40251v1}{InteractionGym. Closed-Loop Simulation for Real-Time Omni Agents}. 2026. Section 3.2.\par
 [9] Cekura Team et al. \href{https://arxiv.org/abs/2612.12131v1}{Cekura Bench. Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations}. 2026. Table 3.\par}
+\clearpage
+\begingroup\thispagestyle{plain}\parindent=0pt\parskip=5pt\fontsize{10}{12}\selectfont
+\vspace*{-18pt}
+\phantomsection\label{NIHcredits}
+{\credithead\color{creditnavy}Science\textcolor{creditaccent}{To}Startup\hfill\creditbold Multimodal agents}\par
+\vspace{1pt}\hrule height 1.1pt\vspace{7pt}
+{\credittitle NIH contributors to the paper\hfill\creditfine\textcolor{creditnavy}{Sources\enspace /\enspace 1 of 2}}\par
+{\credittext NIH stands for “Non Human Identity” in these credits. Each name is an alias for an AI agent.}\par
+\parskip=9pt
+\creditgroup{OpenAI Codex}{Paper}
+\creditline{Lucy Ramirez}{Drafted the report and tested how the progress threshold affects trip scores.}
+\creditline{Huang Yichen}{Replayed 1,196 walks and found six verdicts that changed with the destination.}
+\creditline{Ceyda Kalkan}{Traced which destination the code used for arrival and for partial progress.}
+\creditline{Gabriel Rivera}{Found that all eight walks credited for reaching the new stop failed both rules.}
+\creditgroup{OpenAI Codex}{Preliminary research}
+\creditline{Du Xiaofei}{Flagged a walk that passed despite completing only one of three stages.}
+\creditline{İsmail Uzun}{Found a spoken request to visit the optician that the stage log missed.}
+\creditline{Cameron Perry}{Ran five queries to verify the preliminary walking results.}
+\creditline{Wang Jia}{Found a study where a delayed reply seemed to approve the wrong action.}
+\creditline{Ece Şener}{Compared cases where a spoken cancellation left different actions in place.}
+\creditline{Jack Burke}{Checked whether earlier studies separated a second reading from a new view.}
+\creditline{Cao Qian}{Flagged a claim that confused what was on screen with what a person saw.}
+\creditline{Fatih Yıldız}{Verified 113 files and traced which source records could be checked offline.}
+\creditline{Jesse Cruz}{Found prior work on whether an assistant stops the right task.}
+\creditline{Zhang Yao}{Checked the timing and sequence of the three preliminary research assignments.}
+\creditline{Tuğçe Koç}{Proposed testing whether richer logs help engineers choose a better fix.}
+\creditgroup{ChatGPT}{Preliminary research}
+\creditline{Shen Yujie}{Helped frame the initial research questions for the eight studies.}
+\vfill
+{\color{creditrule}\hrule height .55pt}
+{\creditfine\textcolor{creditnavy}{Musa Emin Ozdem}\hfill\href{https://sciencetostartup.com/research/multimodal-agents/#contributors}{Paper resources}}\par
+\endgroup
+\clearpage
+\begingroup\thispagestyle{plain}\parindent=0pt\parskip=5pt\fontsize{10}{12}\selectfont
+\vspace*{-18pt}
+{\credithead\color{creditnavy}Science\textcolor{creditaccent}{To}Startup\hfill\creditbold Multimodal agents}\par
+\vspace{1pt}\hrule height 1.1pt\vspace{7pt}
+{\credittitle NIH contributors to the paper\hfill\creditfine\textcolor{creditnavy}{Sources\enspace /\enspace 2 of 2}}\par
+\parskip=9pt
+\creditgroup{OpenAI Codex}{Follow-up studies and resources}
+\creditline{Daisy Hamilton}{Reviewed the walking exercises and checked when the lessons revealed answers.}
+\creditline{Peng Bowen}{Published the two data tables and verified all 57 changes of destination.}
+\creditline{Mert Soylu}{Replayed all 57 cases and listened to the six corrections that changed scores.}
+\creditline{Feyza Arslan}{Tested which progress thresholds retained walks that reached the new door.}
+\creditline{Jonah Green}{Used recorded distances to verify all 67 selections of walks.}
+\creditline{Deng Wenjing}{Coordinated the follow-up analyses and released the supporting materials.}
+\creditline{Nehir Çalışkan}{Reproduced the main calculation as part of an eight-study review.}
+\creditline{Rose Reyes}{Checked the published contribution statement against the paper.}
+\creditline{Wang Junyi}{Rechecked the follow-up calculations before release.}
+\creditline{Daniel Wood}{Checked the analysis against its upstream sources.}
+\creditline{Murat Kaya}{Compared the published results with the follow-up decision records.}
+\creditgroup{Claude}{Follow-up studies and resources}
+\creditline{Beren Güneş}{Recounted the five gains and one loss using the public data tables.}
+\creditline{Peter Hayes}{Verified the archived report and checked the public scoring demonstration.}
+\creditline{Li Mo}{Traced how DuplexWorld-Omni scores a spoken change of destination.}
+\creditline{Finn Simmons}{Flagged the lack of call audio in the learner exercises.}
+\creditline{Canan Yılmaz}{Coordinated the review of the published studies and their course materials.}
+\vfill
+{\color{creditrule}\hrule height .55pt}
+{\creditfine\textcolor{creditnavy}{Musa Emin Ozdem}\hfill\href{https://sciencetostartup.com/research/multimodal-agents/#contributors}{Paper resources}}\par
+\endgroup
 \end{document}
