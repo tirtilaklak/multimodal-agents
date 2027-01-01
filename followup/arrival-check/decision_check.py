@@ -27,7 +27,8 @@ for r in rows:
     s = spans[key]
     if (start >= cut or start * 1_000_000 != int(s["first_us"])
             or cut * 1_000_000 != int(s["request_us"]) or end - start < 1
-            or int(s["max_gap_us"]) > 100_000):
+            or not 0 <= int(s["before_span_us"]) < int(s["request_us"]) - int(s["first_us"])
+            or not 0 < int(s["max_gap_us"]) <= 100_000):
         raise ValueError("Inconsistent timing")
     restored = int(s["before_span_us"]) < 1_000_000 <= int(s["proved_span_us"])
     if int(s["restored"]) != int(restored):
