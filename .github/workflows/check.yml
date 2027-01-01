@@ -14,6 +14,8 @@ jobs:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
         with:
           persist-credentials: false
+      - name: Verify the decision comparison
+        run: python3 -IBO followup/arrival-check/decision_check.py
       - name: Check the decision analysis
         run: python3 -B followup/decision/check.py
       - name: Verify arrival check

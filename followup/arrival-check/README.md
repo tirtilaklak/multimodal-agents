@@ -61,3 +61,11 @@ python3.11 -B followup/arrival-check/boundaries.py --cache .work
 ## What did the human panel check?
 
 [Four reviewers, five settings and 15 pedestrian tasks](panel/) shows how much the published average can establish. The independent boundary check in this folder is specific to the credited records in the pinned archive. The first qualifying sample in those records begins the relevant stop. A general scorer must also consider a later stop when an initial visit lasts less than a second.
+
+## Could the panel have seen all five changed calls?
+
+**At least three of the five changed calls fall outside a sample of one run per task.** The [timing records](boundaries.csv) and [continuous sample spans](continuity.csv) put two calls in `ped_e03` and three in `ped_h06`. On those calls the walker was standing before the next request and completed a second only after it arrived.
+
+Even if the original panel selected a changed call from each task, that would cover two of five. This bound assumes the same task identifiers and at most one run per task in the published sample. We do not know which runs the panel saw or what the reviewers thought about either time rule. The [task totals](tasks.csv) provide a second check on the two changes and three changes respectively. The panel evaluated the original scores. A separate review of the five calls would need to ask specifically about continuing a stop across the next request.
+
+Run `python3.11 -IBO decision_check.py` in this folder for the [offline calculation](decision_check.py). This exploratory check uses existing records. OpenAI Codex prepared it for Musa Emin Ozdem with input from GPT-6.2 Sol and GPT-6.1 Terra.
