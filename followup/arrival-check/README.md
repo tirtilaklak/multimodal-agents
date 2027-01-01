@@ -69,3 +69,7 @@ python3.11 -B followup/arrival-check/boundaries.py --cache .work
 Even if the original panel selected a changed call from each task, that would cover two of five. This bound assumes the same task identifiers and at most one run per task in the published sample. We do not know which runs the panel saw or what the reviewers thought about either time rule. The [task totals](tasks.csv) provide a second check on the two changes and three changes respectively. The panel evaluated the original scores. A separate review of the five calls would need to ask specifically about continuing a stop across the next request.
 
 Run `python3.11 -IBO decision_check.py` in this folder for the [offline calculation](decision_check.py). This exploratory check uses existing records. OpenAI Codex prepared it for Musa Emin Ozdem with input from GPT-6.2 Sol and GPT-6.1 Terra.
+
+### Reuse check
+
+A two-to-two tie earns half credit. A three-to-one majority in favor earns full credit. If a pair of reviewers gives constant identical votes, its κ is undefined. The search now skips that entire assignment and checks the rest. It never averages five of six pairs. The released counts are unchanged.

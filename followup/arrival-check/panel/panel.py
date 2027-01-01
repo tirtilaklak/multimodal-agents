@@ -80,9 +80,14 @@ def allowed_pair_means(h):
                 top = N*discord
                 bot = N*(no[i]+no[j])-2*no[i]*no[j]
                 if bot == 0:
-                    raise ValueError("A pair has undefined kappa")
+                    # This assignment has no six-pair mean. Keep searching
+                    # other assignments, never average only five pairs.
+                    den = 0
+                    break
                 # Sum 1 - kappa without rounding or numerical tolerances.
                 num, den = num*bot + den*top, den*bot
+            if not den:
+                continue
             f, g = 6*den-num, 6*den
             if 205*g <= 1000*f < 215*g:
                 return True, True

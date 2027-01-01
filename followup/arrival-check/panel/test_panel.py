@@ -13,6 +13,25 @@ import panel
 
 
 class TestPanel(unittest.TestCase):
+    def test_some_assignments_have_undefined_pairs(self):
+        # Two tied tasks and 63 unanimous approvals. Enumerate all 36
+        # ordered assignments without the symmetry reduction in panel.py.
+        from itertools import combinations
+        values = set()
+        for a, b in product(combinations(range(4), 2), repeat=2):
+            votes = [[int(i in a), int(i in b)] + [1]*63 for i in range(4)]
+            kappas = []
+            for x, y in combinations(votes, 2):
+                observed = Q(sum(u == v for u,v in zip(x,y)), 65)
+                chance = Q(sum(x)*sum(y)+(65-sum(x))*(65-sum(y)), 65**2)
+                if chance == 1:
+                    break
+                kappas.append((observed-chance)/(1-chance))
+            if len(kappas) == 6:
+                values.add(sum(kappas)/6)
+        self.assertEqual(values, {Q(15937,73344), Q(31,96)})
+        self.assertEqual(panel.allowed_pair_means((0,0,2,0,63)), (False,True))
+
     def test_half_points(self):
         self.assertEqual(panel.possible_totals(), [116])
         self.assertFalse(panel.compatible(Q(11500, 130), "89.2"))
