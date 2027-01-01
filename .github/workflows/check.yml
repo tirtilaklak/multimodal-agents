@@ -19,6 +19,8 @@ jobs:
       - name: Verify arrival check
         run: |
           python3 -BO followup/arrival-check/check.py
+          python3 -IBO followup/arrival-check/durations.py
+          python3 -IBO followup/arrival-check/test_durations.py
           python3 -BO followup/arrival-check/test_rule.py
       - name: Recompute results and verify release files
         run: |

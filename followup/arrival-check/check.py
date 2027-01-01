@@ -60,8 +60,9 @@ def read_profiles(raw, cases):
     for k, start, scope, rad in profile:
         row = profile[k, start, scope, rad]
         full = profile[k, start, "full", rad]
-        wide = profile[k, start, scope, 10]
-        require(all(x <= y and x <= z for x, y, z in zip(row, full, wide)), k)
+        wider = profile[k, start, scope, {3: 6, 6: 10, 10: 10}[rad]]
+        require(row[:2] == wider[:2], 'Sample windows cannot depend on radius')
+        require(all(x <= y and x <= z for x, y, z in zip(row, full, wider)), k)
         if scope == "leg":
             require(all(a < 0 or b >= 0 for a,b in zip(full[4:], row[2:4])), k)
         if (start, scope, rad) == ("cue", "full", 6):

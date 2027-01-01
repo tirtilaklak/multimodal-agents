@@ -24,6 +24,18 @@ Two calls had no position samples after the cue. Both appear in “Neither obser
 
 With that extension, a three-metre radius gives three revised-door visits. Ten metres gives nine. Starting at the end of the user’s correction gives the same six-metre counts for observed visits across the 56 calls with a matched turn. All eight original credits come from [two tasks](tasks.csv). The simulator may use the same arrival to advance the stage. A long stop can include time spent listening to another request. These observations cannot establish whether a walker intended to comply, or which duration people would consider a successful arrival.
 
+## How much does the one-second threshold matter?
+
+*Additional analysis from 1 January 2027. OpenAI Codex prepared the calculation and tests for Musa Emin Ozdem.*
+
+A stop qualifies when its sampled duration is at least the threshold. At six metres, cutting the clock at the next request leaves the same three revised-door stops for any minimum duration above 0.0834 seconds through 1.2917 seconds. For instance, changing the requirement from one second to half a second would restore none of the five stops. Letting an uninterrupted stop finish preserves all eight through 19.4584 seconds, including the visit to both doors.
+
+We rechecked [the first second of each stop](continuity.csv) against the hashed position logs. All five restored stops had 25 consecutive standing samples within six metres, with no observed gap longer than 0.0417 seconds. In E03 trial 1 (gpt_live), the standing samples at the revised door before the request spanned 0.0416 seconds. The next request came 0.0593 seconds after the first sample. The original door still qualified. Letting the revised stop finish gave both doors credit. The samples cannot establish behavior between observations or the walker’s intent.
+
+The [duration table](durations.csv) shows every interval where the counts stay constant, starting at the cue. Both ends count, in microseconds. A blank upper limit covers every longer threshold. Zero requires a standing sample. These extra comparisons describe the recorded walks. They cannot tell us how long a user expects a walker to wait.
+
+Run `python3.11 -IB followup/arrival-check/durations.py` and `python3.11 -IB followup/arrival-check/test_durations.py` from the repository root to compare the timelines with the recorded spans and check the thresholds.
+
 ## Reproduce it
 
 From the repository root with Python 3.11 or later, verify the archived comparisons and run five synthetic tests offline.
@@ -33,7 +45,7 @@ python3.11 -IB followup/arrival-check/check.py
 python3.11 -IB followup/arrival-check/test_rule.py
 ```
 
-To check the positions, first rebuild the public cache using the [source instructions](../../METHODS.md#reproduce-the-counts). Run these commands in the environment with PyYAML. The second calculation groups adjacent sample indices separately for each door on the eight credited walks.
+To check the positions, first rebuild the public cache using the [source instructions](../../METHODS.md#reproduce-the-counts). Run these commands in the environment with PyYAML. The second calculation checks every sampled state, distance and gap through the first full second, then groups adjacent sample indices separately for each door on the eight credited walks. In continuity.csv, before_span_us ends at the last sample before the next request or the first sample proving one second, whichever comes first.
 
 ```sh
 python3.11 -B followup/arrival-check/check.py --cache .work
@@ -43,3 +55,5 @@ python3.11 -B followup/arrival-check/boundaries.py --cache .work
 [Profiles](profiles.csv) give the longest sampled standing span per door in microseconds. A value of −2 means no in-radius position, −1 means no stand among in-radius positions, and 0 denotes a single standing sample. In the two `across` columns, −2 means no qualifying span crossed the next request. The [60 comparisons](results.csv) use the current leg, the full remaining track or the leg plus an uninterrupted stop across the boundary (`carry`). The `under_1s` column includes empty windows and uses the original leg for `carry`. With no later request the leg runs to the final sample.
 
 [Bhosale and colleagues](https://arxiv.org/abs/2612.14354v1) created [DuplexWorld-Omni](https://huggingface.co/datasets/CentificResearchLab/duplex-world-omni/tree/a406fc73bb1ec599430eed0d20b59eb8ec7ff705). OpenAI Codex prepared this analysis for Musa Emin Ozdem using archived simulated calls. No new human evaluations took place. [Reuse and attribution](../../NOTICE.md)
+
+*1 January 2027. GPT-6.2 Sol and GPT-6.1 Terra reviewed selected passages and calculations. These automated checks add no independent human observations.*
