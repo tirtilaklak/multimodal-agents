@@ -7,6 +7,8 @@
 
 **[Try a two-minute decision](https://sciencetostartup.com/research/tools/participate/navigation/)** Which walk reached the right door? This voluntary exercise uses a fictional case. Adults may try it once and keep their answer private.
 
+**[How much does a pooled human score tell a navigation designer?](followup/arrival-check/panel/)** The source reports 89.2% agreement across five settings. Its 15 pedestrian tasks could account for eight to 15 credits. The four reviewers judged the source benchmark. Their votes cannot validate a new one-second stop rule.
+
 **[What if the next request interrupts the clock?](followup/arrival-check/)** Requiring a one-second stop before the next request left three of eight credited arrivals. All five other stops continued through the request. One walker stopped at both doors.
 
 [Read the paper](paper/paper.pdf) · [Compare six walks](https://sciencetostartup.com/research/multimodal-agents/demo/) · [Browse the data](https://huggingface.co/datasets/muse26/walking-destinations) · [Report DOI](https://doi.org/10.5281/zenodo.25740065) · [Cite](CITATION.cff)

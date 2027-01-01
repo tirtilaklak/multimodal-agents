@@ -1,0 +1,84 @@
+{
+  "paper": "https://arxiv.org/pdf/2612.14354v1",
+  "sha256": "36a25a5130a6d2f8a6a60176e0ea8920bc91b94f232988428049308812c150a8",
+  "input": {
+    "tasks": 65,
+    "reviewers": 4,
+    "pedestrian": 15,
+    "credit_pct": "89.2",
+    "fleiss": "0.28",
+    "mean_cohen": "0.21",
+    "published_half_width_pp_unused": "6.6"
+  },
+  "task_credits": 58,
+  "pedestrian_credit_min_max_from_score_only": [
+    8,
+    15
+  ],
+  "histograms_matching_credit": 2040,
+  "histograms_also_matching_fleiss": 26,
+  "histograms_matching_all_three_points": [
+    {
+      "histogram_zero_through_four_yes": [
+        0,
+        3,
+        8,
+        6,
+        48
+      ],
+      "strict_yes": 54,
+      "ties": 8,
+      "strict_no": 3,
+      "nonunanimous": 17,
+      "pedestrian_strict_yes_min_max": [
+        4,
+        15
+      ],
+      "pedestrian_credit_min_max": [
+        8.0,
+        15
+      ],
+      "fleiss_exact": "5957/21297",
+      "illustrative_normal_half_width_pp": 6.262
+    },
+    {
+      "histogram_zero_through_four_yes": [
+        0,
+        1,
+        12,
+        1,
+        51
+      ],
+      "strict_yes": 52,
+      "ties": 12,
+      "strict_no": 1,
+      "nonunanimous": 14,
+      "pedestrian_strict_yes_min_max": [
+        2,
+        15
+      ],
+      "pedestrian_credit_min_max": [
+        8.0,
+        15
+      ],
+      "fleiss_exact": "227/812",
+      "illustrative_normal_half_width_pp": 5.475
+    }
+  ],
+  "histograms_in_wider_cohen_band_0_20_through_0_22": [
+    [
+      0,
+      3,
+      8,
+      6,
+      48
+    ],
+    [
+      0,
+      1,
+      12,
+      1,
+      51
+    ]
+  ]
+}

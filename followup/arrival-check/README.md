@@ -57,3 +57,7 @@ python3.11 -B followup/arrival-check/boundaries.py --cache .work
 [Bhosale and colleagues](https://arxiv.org/abs/2612.14354v1) created [DuplexWorld-Omni](https://huggingface.co/datasets/CentificResearchLab/duplex-world-omni/tree/a406fc73bb1ec599430eed0d20b59eb8ec7ff705). OpenAI Codex prepared this analysis for Musa Emin Ozdem using archived simulated calls. No new human evaluations took place. [Reuse and attribution](../../NOTICE.md)
 
 *1 January 2027. GPT-6.2 Sol and GPT-6.1 Terra reviewed selected passages and calculations. These automated checks add no independent human observations.*
+
+## What did the human panel check?
+
+[Four reviewers, five settings and 15 pedestrian tasks](panel/) shows how much the published average can establish. The independent boundary check in this folder is specific to the credited records in the pinned archive. The first qualifying sample in those records begins the relevant stop. A general scorer must also consider a later stop when an initial visit lasts less than a second.
